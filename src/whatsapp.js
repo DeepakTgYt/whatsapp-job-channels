@@ -36,6 +36,8 @@ async function resolveChannels() {
 }
 
 async function start() {
+  try { if (state.sock) { state.sock.ev.removeAllListeners(); state.sock.end(undefined); } } catch (e) {}
+  state.lastStartAt = Date.now();
   const auth = await useMongoAuthState();
   const { version } = await fetchLatestBaileysVersion();
   const sock = makeWASocket({
@@ -85,7 +87,7 @@ async function start() {
         console.error('Logged out from phone. Clearing session; a new pairing code will be generated.');
         await auth.clear();
       }
-      setTimeout(start, code === DisconnectReason.loggedOut ? 5000 : 3000);
+      setTimeout(safeStart, code === DisconnectReason.loggedOut ? 5000 : 3000);
     }
   });
 
@@ -103,6 +105,23 @@ async function start() {
     }
   });
 }
+
+let starting = false;
+async function safeStart() {
+  if (starting) return;
+  starting = true;
+  try { await start(); } catch (e) {
+    console.error('WA start failed, retry in 10s:', e.message);
+    setTimeout(safeStart, 10000);
+  } finally { starting = false; }
+}
+// watchdog: if the socket stays down for >2 min, rebuild it
+setInterval(() => {
+  if (!state.ready && state.lastStartAt && Date.now() - state.lastStartAt > 120000 && !state.pairingCode) {
+    console.error('WA watchdog: not connected, restarting socket');
+    safeStart();
+  }
+}, 60000).unref();
 
 async function send(jid, text) {
   if (!allowed.has(jid)) throw new Error('BLOCKED: sending allowed only to own channels'); // hard privacy lock
