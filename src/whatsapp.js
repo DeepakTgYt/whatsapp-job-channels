@@ -36,6 +36,7 @@ async function resolveChannels() {
 }
 
 async function start() {
+  console.log('WA start()');
   try { if (state.sock) { state.sock.ev.removeAllListeners(); state.sock.end(undefined); } } catch (e) {}
   state.lastStartAt = Date.now();
   const auth = await useMongoAuthState();
@@ -83,6 +84,7 @@ async function start() {
     if (connection === 'close') {
       state.ready = false;
       const code = lastDisconnect?.error?.output?.statusCode;
+      console.error('WA connection closed, code', code, lastDisconnect?.error?.message);
       if (code === DisconnectReason.loggedOut) {
         console.error('Logged out from phone. Clearing session; a new pairing code will be generated.');
         await auth.clear();
