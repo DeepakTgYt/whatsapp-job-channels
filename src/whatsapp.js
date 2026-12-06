@@ -1,16 +1,15 @@
 // WhatsApp connection (Baileys). PRIVACY RULES, enforced in code:
 //  - no chat history sync, no contacts/chats stored, incoming messages from others are ignored
 //  - the bot can send ONLY to the 4 channel JIDs (+ its own self-chat for command replies)
-const {
-  default: makeWASocket,
-  DisconnectReason,
-  fetchLatestBaileysVersion,
-  Browsers,
-  jidNormalizedUser,
-  generateMessageIDV2,
-  getBinaryNodeChild,
-  getBinaryNodeChildren,
-} = require('@whiskeysockets/baileys');
+// Baileys 7 is ESM-only: loaded lazily in start() (all other uses happen after a successful start)
+let B = {};
+let makeWASocket, DisconnectReason, fetchLatestBaileysVersion, Browsers, jidNormalizedUser, generateMessageIDV2, getBinaryNodeChild, getBinaryNodeChildren;
+async function loadBaileys() {
+  if (makeWASocket) return;
+  B = await import('@whiskeysockets/baileys');
+  ({ DisconnectReason, fetchLatestBaileysVersion, Browsers, jidNormalizedUser, generateMessageIDV2, getBinaryNodeChild, getBinaryNodeChildren } = B);
+  makeWASocket = B.default || B.makeWASocket;
+}
 const pino = require('pino');
 const cfg = require('./config');
 const { useMongoAuthState } = require('./auth');
@@ -39,6 +38,7 @@ async function start() {
   console.log('WA start()');
   try { if (state.sock) { state.sock.ev.removeAllListeners(); state.sock.end(undefined); } } catch (e) {}
   state.lastStartAt = Date.now();
+  await loadBaileys();
   const auth = await useMongoAuthState();
   const { version } = await fetchLatestBaileysVersion();
   const sock = makeWASocket({
@@ -198,7 +198,7 @@ async function sendChannelImage(key, img, caption) {
   if (!jid || !allowed.has(jid) || !/@newsletter$/.test(jid)) throw new Error('BLOCKED: image allowed only to own channels');
   if (!state.ready) throw new Error('WhatsApp not connected');
   const up = await uploadNewsletterImage(img.jpeg);
-  const { proto } = require('@whiskeysockets/baileys');
+  const { proto } = B;
   const msg = proto.Message.encode({
     imageMessage: {
       url: up.url, directPath: up.directPath, mimetype: 'image/jpeg', fileSha256: up.sha, fileLength: img.jpeg.length,
