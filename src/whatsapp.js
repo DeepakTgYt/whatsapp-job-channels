@@ -74,6 +74,7 @@ async function start() {
 
   sock.ev.on('connection.update', async ({ connection, lastDisconnect }) => {
     if (connection === 'open') {
+      state.fail405 = 0;
       state.pairingCode = null;
       state.selfJid = jidNormalizedUser(sock.user.id);
       allowed.add(state.selfJid);
@@ -85,6 +86,8 @@ async function start() {
       state.ready = false;
       const code = lastDisconnect?.error?.output?.statusCode;
       console.error('WA connection closed, code', code, lastDisconnect?.error?.message);
+      state.fail405 = code === 405 ? (state.fail405 || 0) + 1 : 0;
+      if (state.fail405 >= 20) { console.error('Persistent 405: session invalid. Clearing session for re-pair.'); state.fail405 = 0; await auth.clear(); }
       if (code === DisconnectReason.loggedOut) {
         console.error('Logged out from phone. Clearing session; a new pairing code will be generated.');
         await auth.clear();
