@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@whiskeysockets/baileys": "6.7.24",
+    "@whiskeysockets/baileys": "6.17.16",
     "express": "^5.3.0",
     "mongodb": "^7.9.1",
     "mupdf": "1.28.6",
