@@ -11,7 +11,7 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
-const { proto } = require('@whiskeysockets/baileys');
+let proto; try { ({ proto } = require('@whiskeysockets/baileys')); } catch (e) { /* ESM-only on old Node: whatsapp.js injects it via setProto */ }
 const cfg = require('./config');
 const { col, getKV, setKV } = require('./db');
 
@@ -147,4 +147,4 @@ async function status() {
   };
 }
 
-module.exports = { bank, pickQuestion, buildPoll, validate, encodeQuizMessage, decodeQuizMessage, readField, enqueueQuiz, recordResult, status, isOff, QUIZ_EXPIRE_MS };
+module.exports = { setProto: (p) => { proto = p; }, bank, pickQuestion, buildPoll, validate, encodeQuizMessage, decodeQuizMessage, readField, enqueueQuiz, recordResult, status, isOff, QUIZ_EXPIRE_MS };

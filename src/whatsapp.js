@@ -9,6 +9,7 @@ async function loadBaileys() {
   B = await import('@whiskeysockets/baileys');
   ({ DisconnectReason, fetchLatestBaileysVersion, Browsers, jidNormalizedUser, generateMessageIDV2, getBinaryNodeChild, getBinaryNodeChildren } = B);
   makeWASocket = B.default || B.makeWASocket;
+  try { require('./quiz').setProto(B.proto); } catch (e) {}
 }
 const pino = require('pino');
 const cfg = require('./config');
