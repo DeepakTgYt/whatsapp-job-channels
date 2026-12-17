@@ -494,6 +494,7 @@ async function quizCommand(arg) {
     if (key === 'new') { const c = await wa.newPairing(); return c ? 'PAIR ' + c : 'Code nahi bana, logs dekhein.'; }
     return wa.state.pairingCode ? 'PAIR ' + wa.state.pairingCode + ' (age ' + Math.round((Date.now() - (wa.state.pairingAt || 0)) / 1000) + 's)' : 'Abhi koi code nahi. cmd=pair new';
   }
+  if (sub === 'admin') return command('/' + parts.slice(1).join(' ')); // HTTP admin: cmd=admin clearqueue | admin pause | admin resume | admin status
   if (sub === 'image') return imageCommand(parts.slice(1).join(' ')); // HTTP admin: /quiz?key=..&cmd=image%20test%20<url>
   if (sub === 'desc') { // HTTP admin: cmd=desc get <key|all> | desc set <key|all> <text, \n for newline>
     const keys0 = cfg.CHANNELS.map((c) => c.key);
