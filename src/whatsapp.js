@@ -62,21 +62,28 @@ async function start() {
   sock.ev.on('creds.update', auth.saveCreds);
 
   // first-time link with an 8-letter pairing code (WhatsApp > Linked devices > Link with phone number)
+  // Ask for it only once WhatsApp is ready for pairing (first 'qr' event), never on a fixed timer.
+  let asked = false;
   if (!sock.authState.creds.registered) {
-    setTimeout(async () => {
+    sock.ev.on('connection.update', async ({ qr }) => {
+      if (!qr || asked || sock.authState.creds.registered) return;
+      asked = true;
       try {
+        await new Promise((r) => setTimeout(r, 1500));
         state.pairingCode = await sock.requestPairingCode(cfg.WA_PHONE);
+        state.pairingAt = Date.now();
         console.log('PAIRING CODE:', state.pairingCode);
       } catch (e) {
         console.error('pairing code error', e.message);
       }
-    }, 4000);
+    });
   }
 
   sock.ev.on('connection.update', async ({ connection, lastDisconnect }) => {
     if (connection === 'open') {
       state.fail405 = 0;
       state.pairingCode = null;
+      clearTimeout(state.pairTimer); state.pairTimer = null;
       state.selfJid = jidNormalizedUser(sock.user.id);
       allowed.add(state.selfJid);
       await resolveChannels();
@@ -89,9 +96,18 @@ async function start() {
       console.error('WA connection closed, code', code, lastDisconnect?.error?.message);
       state.fail405 = code === 405 ? (state.fail405 || 0) + 1 : 0;
       if (state.fail405 >= 20) { console.error('Persistent 405: session invalid. Clearing session for re-pair.'); state.fail405 = 0; await auth.clear(); }
-      if (code === DisconnectReason.loggedOut) {
+      const wasRegistered = !!sock.authState.creds.registered;
+      if (code === DisconnectReason.loggedOut && wasRegistered) {
         console.error('Logged out from phone. Clearing session; a new pairing code will be generated.');
         await auth.clear();
+      }
+      if (!wasRegistered) {
+        // pairing not finished: do not spin out a new code every few seconds (kills the code, WhatsApp rate-limits)
+        state.pairingCode = null;
+        console.error('Pairing socket closed; next pairing attempt in 90s (admin: cmd=pair new)');
+        clearTimeout(state.pairTimer);
+        state.pairTimer = setTimeout(() => { state.pairTimer = null; safeStart(); }, 90000);
+        return;
       }
       setTimeout(safeStart, code === DisconnectReason.loggedOut ? 5000 : 3000);
     }
@@ -123,7 +139,7 @@ async function safeStart() {
 }
 // watchdog: if the socket stays down for >2 min, rebuild it
 setInterval(() => {
-  if (!state.ready && state.lastStartAt && Date.now() - state.lastStartAt > 120000 && !state.pairingCode) {
+  if (!state.ready && state.lastStartAt && Date.now() - state.lastStartAt > 120000 && !state.pairingCode && !state.pairTimer) {
     console.error('WA watchdog: not connected, restarting socket');
     safeStart();
   }
@@ -247,4 +263,14 @@ async function setChannelDesc(key, text) {
   return true;
 }
 
-module.exports = { getChannelDesc, setChannelDesc, start, state, sendToChannel, sendSelf, sendQuiz, sendChannelImage, uploadNewsletterImage, fetchChannelPosts, resolveChannels };
+// admin: fresh pairing socket now; resolves with the new code (or null after 25s)
+async function newPairing() {
+  if (state.ready) return 'connected';
+  clearTimeout(state.pairTimer); state.pairTimer = null;
+  state.pairingCode = null;
+  await safeStart();
+  for (let i = 0; i < 25 && !state.pairingCode; i++) await new Promise((r) => setTimeout(r, 1000));
+  return state.pairingCode;
+}
+
+module.exports = { newPairing, getChannelDesc, setChannelDesc, start, state, sendToChannel, sendSelf, sendQuiz, sendChannelImage, uploadNewsletterImage, fetchChannelPosts, resolveChannels };

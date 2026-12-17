@@ -489,6 +489,11 @@ async function quizLine() {
 async function quizCommand(arg) {
   const parts = String(arg || '').trim().split(/\s+/);
   const sub = (parts[0] || '').toLowerCase(), key = (parts[1] || '').toLowerCase();
+  if (sub === 'pair') { // HTTP admin: cmd=pair (show code) | pair new (fresh code now)
+    if (wa.state.ready) return 'WhatsApp connected: ' + (wa.state.selfJid || '');
+    if (key === 'new') { const c = await wa.newPairing(); return c ? 'PAIR ' + c : 'Code nahi bana, logs dekhein.'; }
+    return wa.state.pairingCode ? 'PAIR ' + wa.state.pairingCode + ' (age ' + Math.round((Date.now() - (wa.state.pairingAt || 0)) / 1000) + 's)' : 'Abhi koi code nahi. cmd=pair new';
+  }
   if (sub === 'image') return imageCommand(parts.slice(1).join(' ')); // HTTP admin: /quiz?key=..&cmd=image%20test%20<url>
   if (sub === 'desc') { // HTTP admin: cmd=desc get <key|all> | desc set <key|all> <text, \n for newline>
     const keys0 = cfg.CHANNELS.map((c) => c.key);
