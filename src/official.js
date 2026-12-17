@@ -1,6 +1,8 @@
 // Second, independent source: official government websites (no aggregators).
 // Each source returns a list of notices: { title, link, date, org, home, source, channel, forceType }.
 // HTTP is kept light: small timeouts, conditional requests (ETag / If-Modified-Since), small JSON pages.
+const https = require('https');
+const zlib = require('zlib');
 const cfg = require('./config');
 const { getKV, setKV } = require('./db');
 
@@ -10,6 +12,19 @@ const decode = (s) =>
     .replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n));
 const squash = (s) => decode(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
+// bpssc.bihar.gov.in has an expired TLS cert (site-side): public notice page only, so skip cert check for this host alone
+function insecureGet(url, headers, timeout) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, { headers, rejectUnauthorized: false, timeout }, (res) => {
+      if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) { res.resume(); return resolve(insecureGet(new URL(res.headers.location, url).href, headers, timeout)); }
+      const enc = res.headers['content-encoding'];
+      const stream = enc === 'gzip' ? res.pipe(zlib.createGunzip()) : enc === 'br' ? res.pipe(zlib.createBrotliDecompress()) : enc === 'deflate' ? res.pipe(zlib.createInflate()) : res;
+      const chunks = []; stream.on('data', (c) => chunks.push(c)); stream.on('error', reject);
+      stream.on('end', () => resolve({ status: res.statusCode, body: Buffer.concat(chunks).toString('utf8'), etag: res.headers.etag, lastModified: res.headers['last-modified'] }));
+    });
+    req.on('timeout', () => req.destroy(new Error('timeout'))); req.on('error', reject);
+  });
+}
 // ---- conditional GET: returns { notModified } or { body } ----
 async function get(url, { json = false } = {}) {
   const cacheKey = `http:${url}`;
@@ -20,6 +35,13 @@ async function get(url, { json = false } = {}) {
   let lastErr;
   for (let i = 0; i < 2; i++) {
     try {
+      if (!json && /^https:\/\/bpssc\.bihar\.gov\.in\//.test(url)) {
+        const r = await insecureGet(url, { ...headers, 'Accept-Encoding': 'gzip, deflate, br' }, cfg.HTTP_TIMEOUT_MS);
+        if (r.status === 304) return { notModified: true };
+        if (r.status >= 400) throw new Error(`HTTP ${r.status}`);
+        if (r.etag || r.lastModified) await setKV(cacheKey, { etag: r.etag, lastModified: r.lastModified });
+        return { body: r.body };
+      }
       const res = await fetch(url, { headers, signal: AbortSignal.timeout(cfg.HTTP_TIMEOUT_MS), redirect: 'follow' });
       if (res.status === 304) return { notModified: true };
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
