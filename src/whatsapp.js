@@ -104,6 +104,7 @@ async function start() {
       if (!wasRegistered) {
         // pairing not finished: do not spin out a new code every few seconds (kills the code, WhatsApp rate-limits)
         state.pairingCode = null;
+        if (code === DisconnectReason.loggedOut) { console.error('401 before pairing: stale half-paired creds, clearing'); await auth.clear(); }
         console.error('Pairing socket closed; next pairing attempt in 90s (admin: cmd=pair new)');
         clearTimeout(state.pairTimer);
         state.pairTimer = setTimeout(() => { state.pairTimer = null; safeStart(); }, 90000);
