@@ -1,8 +1,8 @@
 // WhatsApp login (Baileys auth state) stored in MongoDB, so a Render restart does not log out.
-const { initAuthCreds, BufferJSON, proto } = require('@whiskeysockets/baileys');
 const { col } = require('./db');
 
 async function useMongoAuthState() {
+  const { initAuthCreds, BufferJSON, proto } = await import('@whiskeysockets/baileys');
   const c = col('wa_auth');
   const read = async (id) => {
     const d = await c.findOne({ _id: id });

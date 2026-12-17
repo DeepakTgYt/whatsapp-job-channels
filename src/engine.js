@@ -4,6 +4,7 @@ const cfg = require('./config');
 const db = require('./db');
 const { col, getKV, setKV } = db;
 const { fetchPosts } = require('./telegram');
+const ca = require('./currentaffairs');
 const { readSource, classifyOfficial, resetCache } = require('./official');
 const tp = require('./thirdparty');
 const { buildCard, buildOfficialCard, renderCard, footer, fmtDate, normTitle, hashTitle, parseDate, SHARE_LINE } = require('./format');
@@ -91,6 +92,23 @@ async function accept(card, channel, extra) {
   return true;
 }
 
+// current affairs: owner's Telegram CA post -> same WhatsApp channel, max CA_PER_DAY per channel
+async function acceptCA(p, ch) {
+  if (!cfg.CA_ENABLED || !ca.isCurrentAffairs(p.text)) return false;
+  const dateStr = new Date().toLocaleDateString('en-IN', { timeZone: cfg.TZ, day: '2-digit', month: 'short', year: 'numeric' });
+  const card = ca.buildCA(p.text, dateStr);
+  if (!card) return false;
+  const dayAgo = new Date(Date.now() - 20 * 3600e3);
+  const today = await col('posts').countDocuments({ channel: ch.key, type: 'ca', createdAt: { $gte: dayAgo } });
+  if (today >= cfg.CA_PER_DAY) return false;
+  if (await col('dedup').findOne({ _id: card.hash + ':' + ch.key })) return false;
+  await col('dedup').updateOne({ _id: card.hash + ':' + ch.key }, { $set: { links: [], at: new Date() } }, { upsert: true });
+  await col('posts').insertOne({ hash: card.hash, channel: ch.key, type: 'ca', title: card.title, links: [], createdAt: new Date(), reminded: [], src: 'telegram-ca', tgId: p.id });
+  await col('queue').insertOne({ channel: ch.key, text: card.text, kind: 'ca', status: 'pending', createdAt: new Date() });
+  kick();
+  return true;
+}
+
 // ---- 1a. poll Telegram (every POLL_MINUTES) ----
 async function poll() {
   if (!cfg.TELEGRAM_ENABLED) { stats.lastPoll = new Date(); return; } // optional, secondary source
@@ -108,7 +126,7 @@ async function poll() {
       }
       for (const p of posts.filter((p) => p.id > last)) {
         let card = buildCard(p, ch);
-        if (!card) continue; // quiz / poll / non-job post
+        if (!card) { await acceptCA(p, ch).catch((e) => logErr('ca', e)); continue; } // quiz / poll / current affairs / other
         // same channel rules as web sources: a local/other-state job posted in our SSC/Railway/Army source is skipped or re-routed
         const dest = tp.routeChannel(card.title, ch.key === 'bihar' ? 'bihar' : null);
         if (!dest) continue; // unsure -> skip rather than misroute
@@ -260,6 +278,7 @@ async function sendNext() {
         if (await quiz.isOff()) { await col('queue').updateOne({ _id: item._id }, { $set: { status: 'skipped' } }); continue; }
         if (Date.now() - new Date(item.createdAt).getTime() > quiz.QUIZ_EXPIRE_MS()) { await col('queue').updateOne({ _id: item._id }, { $set: { status: 'expired' } }); continue; }
       }
+      if (item.kind !== 'quiz' && item.kind !== 'top' && Date.now() - new Date(item.createdAt).getTime() > cfg.STALE_HOURS * 3600e3) { await col('queue').updateOne({ _id: item._id }, { $set: { status: 'expired' } }); continue; } // fresh notifications only, never an old backlog
       if (item.kind === 'top' && Date.now() - new Date(item.createdAt).getTime() > 2 * 3600e3) { await col('queue').updateOne({ _id: item._id }, { $set: { status: 'expired' } }); continue; } // "aaj ki" post is stale next morning
       const sentLastHour = await col('queue').countDocuments({ channel: item.channel, status: 'sent', sentAt: { $gte: hourAgo } });
       if (sentLastHour >= cfg.MAX_POSTS_PER_HOUR) continue;

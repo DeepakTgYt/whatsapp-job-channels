@@ -60,6 +60,9 @@ module.exports = {
   QUIET_START: Number(env('QUIET_START', 22)),          // no posts from 22:00 ...
   QUIET_END: Number(env('QUIET_END', 6)),               // ... to 06:00 (queued, sent in the morning)
   MAX_POSTS_PER_HOUR: Number(env('MAX_POSTS_PER_HOUR', 6)), // per channel, anti-spam
+  CA_ENABLED: env('CA_ENABLED', 'true') !== 'false', // current affairs from owner's Telegram channels
+  CA_PER_DAY: Number(env('CA_PER_DAY', 4)), // per WhatsApp channel
+  STALE_HOURS: Number(env('STALE_HOURS', 12)), // queued post older than this is dropped, not sent
   MIN_GAP_SECONDS: Number(env('MIN_GAP_SECONDS', 90)),  // gap between any two sends
   DIGEST_HOUR: Number(env('DIGEST_HOUR', 8)),           // morning digest 08:00
   REMINDER_HOUR: Number(env('REMINDER_HOUR', 18)),      // last-date reminders 18:00
