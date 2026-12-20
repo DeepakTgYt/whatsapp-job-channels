@@ -1704,6 +1704,58 @@
         "Watt / वाट"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra132",
+      "tag": "Science",
+      "hi": "तापमान का SI मात्रक क्या है?",
+      "en": "What is the SI unit of temperature?",
+      "options": [
+        "Kelvin / केल्विन",
+        "Celsius / सेल्सियस",
+        "Fahrenheit / फारेनहाइट",
+        "Joule / जूल"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra133",
+      "tag": "Science",
+      "hi": "धारिता (capacitance) का SI मात्रक क्या है?",
+      "en": "What is the SI unit of capacitance?",
+      "options": [
+        "Farad / फैराड",
+        "Henry / हेनरी",
+        "Tesla / टेस्ला",
+        "Weber / वेबर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra134",
+      "tag": "Science",
+      "hi": "मानव शरीर का सबसे बड़ा अंग कौन-सा है?",
+      "en": "Which is the largest organ of the human body?",
+      "options": [
+        "Skin / त्वचा",
+        "Liver / यकृत",
+        "Heart / हृदय",
+        "Lungs / फेफड़े"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra135",
+      "tag": "Science",
+      "hi": "आँख का कौन-सा भाग प्रवेश करने वाले प्रकाश की मात्रा नियंत्रित करता है?",
+      "en": "Which part of the human eye controls the amount of light entering it?",
+      "options": [
+        "Iris / आइरिस",
+        "Cornea / कॉर्निया",
+        "Retina / रेटिना",
+        "Lens / लेंस"
+      ],
+      "answer": 0
     }
   ]
 }

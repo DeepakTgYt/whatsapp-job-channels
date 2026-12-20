@@ -1704,6 +1704,58 @@
         "14"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss132",
+      "tag": "Polity",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'विधि के समक्ष समानता' देता है?",
+      "en": "Which Article of the Constitution guarantees equality before law?",
+      "options": [
+        "Article 14",
+        "Article 19",
+        "Article 21",
+        "Article 32"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss133",
+      "tag": "GK",
+      "hi": "भारत के प्रथम उपराष्ट्रपति कौन थे?",
+      "en": "Who was the first Vice President of India?",
+      "options": [
+        "Dr. S. Radhakrishnan",
+        "Dr. Rajendra Prasad",
+        "Zakir Husain",
+        "V. V. Giri"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss134",
+      "tag": "GK",
+      "hi": "'आनंदमठ' उपन्यास किसने लिखा?",
+      "en": "Who wrote the novel 'Anandamath'?",
+      "options": [
+        "Bankim Chandra Chattopadhyay",
+        "Rabindranath Tagore",
+        "Premchand",
+        "Sarat Chandra Chattopadhyay"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss135",
+      "tag": "GK",
+      "hi": "एक सप्ताह में कितने घंटे होते हैं?",
+      "en": "How many hours are there in one week?",
+      "options": [
+        "168",
+        "144",
+        "148",
+        "172"
+      ],
+      "answer": 0
     }
   ]
 }

@@ -1678,6 +1678,58 @@
         "Godavari / गोदावरी"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi130",
+      "tag": "BiharGK",
+      "hi": "राजगीर बिहार के किस जिले में स्थित है?",
+      "en": "Rajgir is located in which district of Bihar?",
+      "options": [
+        "Nalanda / नालंदा",
+        "Gaya / गया",
+        "Vaishali / वैशाली",
+        "Munger / मुंगेर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi131",
+      "tag": "BiharGK",
+      "hi": "गांधी मैदान बिहार के किस शहर में है?",
+      "en": "Gandhi Maidan is in which city of Bihar?",
+      "options": [
+        "Patna / पटना",
+        "Gaya / गया",
+        "Bhagalpur / भागलपुर",
+        "Muzaffarpur / मुजफ्फरपुर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi132",
+      "tag": "BiharGK",
+      "hi": "कोसी नदी किस नदी की सहायक नदी है?",
+      "en": "The Kosi river is a tributary of which river?",
+      "options": [
+        "Ganga / गंगा",
+        "Yamuna / यमुना",
+        "Son / सोन",
+        "Gandak / गंडक"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi133",
+      "tag": "BiharGK",
+      "hi": "बिहार की उत्तरी सीमा किस देश से लगती है?",
+      "en": "Which country borders Bihar to the north?",
+      "options": [
+        "Nepal / नेपाल",
+        "Bhutan / भूटान",
+        "Bangladesh / बांग्लादेश",
+        "Myanmar / म्यांमार"
+      ],
+      "answer": 0
     }
   ]
 }

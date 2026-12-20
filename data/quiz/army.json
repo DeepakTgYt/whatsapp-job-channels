@@ -1795,6 +1795,58 @@
         "Field Marshal / फ़ील्ड मार्शल"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar139",
+      "tag": "Defence",
+      "hi": "INS विक्रमादित्य भारत को किस देश से मिला?",
+      "en": "From which country did India acquire INS Vikramaditya?",
+      "options": [
+        "Russia / रूस",
+        "France / फ्रांस",
+        "USA / अमेरिका",
+        "UK / ब्रिटेन"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar140",
+      "tag": "Defence",
+      "hi": "फील्ड मार्शल सैम मानेकशॉ को किस उपनाम से जाना जाता था?",
+      "en": "By what nickname was Field Marshal Sam Manekshaw known?",
+      "options": [
+        "Sam Bahadur / सैम बहादुर",
+        "Sher-e-Hind / शेर-ए-हिंद",
+        "Iron Man / आयरन मैन",
+        "Veer Sam / वीर सैम"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar141",
+      "tag": "Defence",
+      "hi": "ऑफिसर्स ट्रेनिंग अकादमी (OTA) कहाँ स्थित है?",
+      "en": "Where is the Officers Training Academy (OTA) located?",
+      "options": [
+        "Chennai / चेन्नई",
+        "Dehradun / देहरादून",
+        "Pune / पुणे",
+        "Hyderabad / हैदराबाद"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar142",
+      "tag": "Defence",
+      "hi": "CRPF का पूरा नाम क्या है?",
+      "en": "What is the full form of CRPF?",
+      "options": [
+        "Central Reserve Police Force",
+        "Central Rapid Police Force",
+        "Civil Reserve Police Force",
+        "Central Regional Police Force"
+      ],
+      "answer": 0
     }
   ]
 }
