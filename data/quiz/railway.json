@@ -1756,6 +1756,58 @@
         "Lens / लेंस"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra136",
+      "tag": "Science",
+      "hi": "पृथ्वी का सबसे नज़दीकी तारा कौन-सा है?",
+      "en": "Which is the nearest star to Earth?",
+      "options": [
+        "Sun / सूर्य",
+        "Proxima Centauri",
+        "Sirius",
+        "Polaris"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra137",
+      "tag": "Maths",
+      "hi": "12 × 12 कितना होता है?",
+      "en": "What is 12 × 12?",
+      "options": [
+        "144",
+        "124",
+        "154",
+        "132"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra138",
+      "tag": "GK",
+      "hi": "भारत में कितने राज्य हैं ?",
+      "en": "How many states are there in India?",
+      "options": [
+        "28",
+        "29",
+        "27",
+        "30"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra139",
+      "tag": "Science",
+      "hi": "मनुष्य के शरीर में कुल कितनी हड्डियाँ (वयस्क) होती हैं?",
+      "en": "How many bones does an adult human body have?",
+      "options": [
+        "206",
+        "196",
+        "212",
+        "300"
+      ],
+      "answer": 0
     }
   ]
 }

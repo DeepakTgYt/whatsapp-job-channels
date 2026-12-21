@@ -1756,6 +1756,45 @@
         "172"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss136",
+      "tag": "GK",
+      "hi": "भारत का राष्ट्रीय पशु कौन-सा है?",
+      "en": "What is the national animal of India?",
+      "options": [
+        "Bengal Tiger / बाघ",
+        "Lion / शेर",
+        "Elephant / हाथी",
+        "Leopard / तेंदुआ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss137",
+      "tag": "Science",
+      "hi": "जल का रासायनिक सूत्र क्या है?",
+      "en": "What is the chemical formula of water?",
+      "options": [
+        "H2O",
+        "CO2",
+        "NaCl",
+        "O2"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss138",
+      "tag": "Maths",
+      "hi": "15 का 20% कितना होता है?",
+      "en": "What is 20% of 15?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 0
     }
   ]
 }

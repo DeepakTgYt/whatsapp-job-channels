@@ -1847,6 +1847,32 @@
         "Central Regional Police Force"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar143",
+      "tag": "Defence",
+      "hi": "भारत के तीन सशस्त्र बल कौन-से हैं?",
+      "en": "Which are the three armed forces of India?",
+      "options": [
+        "Army, Navy, Air Force / थल, जल, वायु सेना",
+        "Army, Police, Navy",
+        "Navy, Coast Guard, BSF",
+        "Air Force, CRPF, Army"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar144",
+      "tag": "Science",
+      "hi": "ध्वनि निम्न में से किसमें से नहीं गुज़र सकती?",
+      "en": "Sound cannot travel through which of the following?",
+      "options": [
+        "Vacuum / निर्वात",
+        "Water / जल",
+        "Air / वायु",
+        "Steel / इस्पात"
+      ],
+      "answer": 0
     }
   ]
 }

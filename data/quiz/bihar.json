@@ -1730,6 +1730,45 @@
         "Myanmar / म्यांमार"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi134",
+      "tag": "GK",
+      "hi": "गंगा नदी का उद्गम स्थल कौन-सा है?",
+      "en": "Where does the river Ganga originate (as Bhagirathi)?",
+      "options": [
+        "Gangotri / गंगोत्री",
+        "Yamunotri / यमुनोत्री",
+        "Amarkantak / अमरकंटक",
+        "Nashik / नासिक"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi135",
+      "tag": "History",
+      "hi": "बोधगया किस धर्म से सम्बन्धित है?",
+      "en": "Bodh Gaya is associated with which religion?",
+      "options": [
+        "Buddhism / बौद्ध धर्म",
+        "Jainism / जैन धर्म",
+        "Sikhism / सिख धर्म",
+        "Islam / इस्लाम"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi136",
+      "tag": "Maths",
+      "hi": "100 में 4 का भाग देने पर क्या मिलता है?",
+      "en": "What is 100 divided by 4?",
+      "options": [
+        "25",
+        "20",
+        "40",
+        "50"
+      ],
+      "answer": 0
     }
   ]
 }
