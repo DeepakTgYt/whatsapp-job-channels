@@ -1769,6 +1769,58 @@
         "50"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi137",
+      "tag": "Maths",
+      "hi": "7 × 8 कितना होता है?",
+      "en": "What is 7 × 8?",
+      "options": [
+        "56",
+        "54",
+        "48",
+        "63"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi138",
+      "tag": "GK",
+      "hi": "भारत का राष्ट्रीय पशु कौन सा है?",
+      "en": "Which is the national animal of India?",
+      "options": [
+        "Tiger / बाघ",
+        "Lion / शेर",
+        "Elephant / हाथी",
+        "Leopard / तेंदुआ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi139",
+      "tag": "Science",
+      "hi": "पृथ्वी अपनी धुरी पर एक चक्कर लगभग कितने समय में पूरा करती है?",
+      "en": "About how long does Earth take to rotate once on its axis?",
+      "options": [
+        "24 hours / 24 घंटे",
+        "12 hours / 12 घंटे",
+        "365 days / 365 दिन",
+        "30 days / 30 दिन"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi140",
+      "tag": "Maths",
+      "hi": "1 किलोमीटर में कितने मीटर होते हैं?",
+      "en": "How many metres are there in 1 kilometre?",
+      "options": [
+        "1000",
+        "100",
+        "10",
+        "10000"
+      ],
+      "answer": 0
     }
   ]
 }

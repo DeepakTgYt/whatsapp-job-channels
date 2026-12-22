@@ -1873,6 +1873,58 @@
         "Steel / इस्पात"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar145",
+      "tag": "Science",
+      "hi": "पानी किस तापमान पर उबलता है (समुद्र तल पर)?",
+      "en": "At what temperature does water boil at sea level?",
+      "options": [
+        "100°C",
+        "90°C",
+        "80°C",
+        "120°C"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar146",
+      "tag": "Maths",
+      "hi": "50 का आधा कितना होता है?",
+      "en": "What is half of 50?",
+      "options": [
+        "25",
+        "20",
+        "30",
+        "15"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar147",
+      "tag": "GK",
+      "hi": "भारत का राष्ट्रीय ध्वज कितने रंगों की पट्टियों वाला है (चक्र के अलावा)?",
+      "en": "How many coloured stripes does India's national flag have (excluding the wheel)?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar148",
+      "tag": "Science",
+      "hi": "मनुष्य के हृदय में कितने कक्ष होते हैं?",
+      "en": "How many chambers does the human heart have?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 0
     }
   ]
 }

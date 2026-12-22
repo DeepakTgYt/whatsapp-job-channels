@@ -1808,6 +1808,58 @@
         "300"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra140",
+      "tag": "Science",
+      "hi": "सूर्य किस प्रकार का तारा है?",
+      "en": "The Sun is which kind of object?",
+      "options": [
+        "Star / तारा",
+        "Planet / ग्रह",
+        "Moon / चंद्रमा",
+        "Comet / धूमकेतु"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra141",
+      "tag": "Maths",
+      "hi": "एक वर्ग की भुजा 5 सेमी है, उसका क्षेत्रफल कितना होगा?",
+      "en": "A square has side 5 cm. What is its area?",
+      "options": [
+        "25 cm²",
+        "20 cm²",
+        "10 cm²",
+        "15 cm²"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra142",
+      "tag": "GK",
+      "hi": "एक सप्ताह में कितने दिन होते हैं?",
+      "en": "How many days are there in a week?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra143",
+      "tag": "Science",
+      "hi": "पौधे प्रकाश संश्लेषण में कौन सी गैस ग्रहण करते हैं?",
+      "en": "Which gas do plants take in for photosynthesis?",
+      "options": [
+        "Carbon dioxide / कार्बन डाइऑक्साइड",
+        "Nitrogen / नाइट्रोजन",
+        "Hydrogen / हाइड्रोजन",
+        "Helium / हीलियम"
+      ],
+      "answer": 0
     }
   ]
 }
