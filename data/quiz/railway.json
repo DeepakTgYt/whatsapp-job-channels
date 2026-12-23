@@ -1860,6 +1860,71 @@
         "Helium / हीलियम"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra144",
+      "tag": "Maths",
+      "hi": "एक घंटे में कितने मिनट होते हैं?",
+      "en": "How many minutes are there in one hour?",
+      "options": [
+        "60",
+        "30",
+        "100",
+        "120"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra145",
+      "tag": "Science",
+      "hi": "पृथ्वी सूर्य के चारों ओर एक चक्कर कितने समय में पूरा करती है?",
+      "en": "In how much time does the Earth complete one revolution around the Sun?",
+      "options": [
+        "About 365 days / लगभग 365 दिन",
+        "About 30 days / लगभग 30 दिन",
+        "24 hours / 24 घंटे",
+        "About 7 days / लगभग 7 दिन"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra146",
+      "tag": "Science",
+      "hi": "जल (H₂O) के एक अणु में हाइड्रोजन के कितने परमाणु होते हैं?",
+      "en": "How many hydrogen atoms are there in one molecule of water (H₂O)?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra147",
+      "tag": "Maths",
+      "hi": "1 मीटर में कितने सेंटीमीटर होते हैं?",
+      "en": "How many centimetres are there in 1 metre?",
+      "options": [
+        "100",
+        "10",
+        "1000",
+        "50"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra148",
+      "tag": "Science",
+      "hi": "ध्वनि निम्न में से किसमें से होकर नहीं गुज़र सकती?",
+      "en": "Sound cannot travel through which of the following?",
+      "options": [
+        "Vacuum / निर्वात",
+        "Air / वायु",
+        "Water / जल",
+        "Steel / इस्पात"
+      ],
+      "answer": 0
     }
   ]
 }

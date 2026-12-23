@@ -1821,6 +1821,71 @@
         "10000"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi141",
+      "tag": "Maths",
+      "hi": "10 में 5 का गुणा करने पर क्या मिलता है?",
+      "en": "What is 10 multiplied by 5?",
+      "options": [
+        "50",
+        "15",
+        "500",
+        "20"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi142",
+      "tag": "Science",
+      "hi": "मनुष्य के शरीर में रक्त को पंप करने का कार्य कौन सा अंग करता है?",
+      "en": "Which organ pumps blood in the human body?",
+      "options": [
+        "Heart / हृदय",
+        "Liver / यकृत",
+        "Kidney / गुर्दा",
+        "Lung / फेफड़ा"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi143",
+      "tag": "Geography",
+      "hi": "एक वर्ष में कितने महीने होते हैं?",
+      "en": "How many months are there in a year?",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "13"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi144",
+      "tag": "Maths",
+      "hi": "एक त्रिभुज में कितनी भुजाएँ होती हैं?",
+      "en": "How many sides does a triangle have?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi145",
+      "tag": "Science",
+      "hi": "पौधे अपना भोजन किस प्रक्रिया से बनाते हैं?",
+      "en": "By which process do plants prepare their food?",
+      "options": [
+        "Photosynthesis / प्रकाश संश्लेषण",
+        "Respiration / श्वसन",
+        "Digestion / पाचन",
+        "Evaporation / वाष्पीकरण"
+      ],
+      "answer": 0
     }
   ]
 }

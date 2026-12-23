@@ -1925,6 +1925,71 @@
         "5"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar149",
+      "tag": "Maths",
+      "hi": "एक किलोग्राम में कितने ग्राम होते हैं?",
+      "en": "How many grams are there in one kilogram?",
+      "options": [
+        "1000",
+        "100",
+        "10",
+        "500"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar150",
+      "tag": "Science",
+      "hi": "मनुष्य के शरीर में सामान्यतः कितनी आँखें होती हैं?",
+      "en": "How many eyes does a human normally have?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar151",
+      "tag": "Geography",
+      "hi": "भारत के राष्ट्रीय ध्वज में कितने रंगों की पट्टियाँ होती हैं?",
+      "en": "How many colours of horizontal bands does the Indian flag have?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar152",
+      "tag": "Maths",
+      "hi": "100 में से 40 घटाने पर क्या मिलता है?",
+      "en": "What is 100 minus 40?",
+      "options": [
+        "60",
+        "50",
+        "70",
+        "140"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar153",
+      "tag": "Science",
+      "hi": "पानी का हिमांक (जमने का तापमान) सामान्य दाब पर कितना होता है?",
+      "en": "What is the freezing point of water at normal pressure?",
+      "options": [
+        "0°C",
+        "10°C",
+        "100°C",
+        "-10°C"
+      ],
+      "answer": 0
     }
   ]
 }
