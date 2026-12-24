@@ -1886,6 +1886,58 @@
         "Evaporation / वाष्पीकरण"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi146",
+      "tag": "BiharGK",
+      "hi": "उत्तर प्रदेश की राजधानी कौन-सी है?",
+      "en": "What is the capital of Uttar Pradesh?",
+      "options": [
+        "Lucknow / लखनऊ",
+        "Kanpur / कानपुर",
+        "Varanasi / वाराणसी",
+        "Prayagraj / प्रयागराज"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi147",
+      "tag": "BiharGK",
+      "hi": "बिहार के पश्चिम में कौन-सा राज्य स्थित है?",
+      "en": "Which state lies to the west of Bihar?",
+      "options": [
+        "Uttar Pradesh / उत्तर प्रदेश",
+        "West Bengal / पश्चिम बंगाल",
+        "Odisha / ओडिशा",
+        "Assam / असम"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi148",
+      "tag": "BiharGK",
+      "hi": "पश्चिम बंगाल की राजधानी कौन-सी है?",
+      "en": "What is the capital of West Bengal?",
+      "options": [
+        "Kolkata / कोलकाता",
+        "Howrah / हावड़ा",
+        "Siliguri / सिलीगुड़ी",
+        "Durgapur / दुर्गापुर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi149",
+      "tag": "BiharGK",
+      "hi": "चतुर्भुज के चारों कोणों का योग कितना होता है?",
+      "en": "What is the sum of the four angles of a quadrilateral?",
+      "options": [
+        "360°",
+        "180°",
+        "270°",
+        "540°"
+      ],
+      "answer": 0
     }
   ]
 }

@@ -1990,6 +1990,58 @@
         "-10°C"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar154",
+      "tag": "Defence",
+      "hi": "BSF का पूर्ण रूप क्या है?",
+      "en": "What is the full form of BSF?",
+      "options": [
+        "Border Security Force / सीमा सुरक्षा बल",
+        "Border Safety Force / सीमा सुरक्षा दल",
+        "Boundary Security Force / सीमा रक्षा बल",
+        "Border Service Force / सीमा सेवा बल"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar155",
+      "tag": "Defence",
+      "hi": "भारतीय नौसेना के प्रमुख का पद क्या होता है?",
+      "en": "What rank does the Chief of the Indian Navy hold?",
+      "options": [
+        "Admiral / एडमिरल",
+        "General / जनरल",
+        "Air Chief Marshal / एयर चीफ मार्शल",
+        "Commodore / कमोडोर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar156",
+      "tag": "Defence",
+      "hi": "भारतीय थल सेना प्रमुख का पद क्या होता है?",
+      "en": "What rank does the Chief of the Army Staff hold?",
+      "options": [
+        "General / जनरल",
+        "Admiral / एडमिरल",
+        "Colonel / कर्नल",
+        "Major / मेजर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar157",
+      "tag": "Defence",
+      "hi": "एक मिनट में कितने सेकंड होते हैं?",
+      "en": "How many seconds are there in one minute?",
+      "options": [
+        "60",
+        "100",
+        "30",
+        "90"
+      ],
+      "answer": 0
     }
   ]
 }

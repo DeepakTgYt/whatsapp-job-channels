@@ -1886,6 +1886,58 @@
         "6"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss146",
+      "tag": "GK",
+      "hi": "भारत के पहले प्रधानमंत्री कौन थे?",
+      "en": "Who was the first Prime Minister of India?",
+      "options": [
+        "Jawaharlal Nehru / जवाहरलाल नेहरू",
+        "Sardar Patel / सरदार पटेल",
+        "Lal Bahadur Shastri / लाल बहादुर शास्त्री",
+        "Dr. Rajendra Prasad / डॉ. राजेंद्र प्रसाद"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss147",
+      "tag": "GK",
+      "hi": "राजस्थान की राजधानी कौन-सी है?",
+      "en": "What is the capital of Rajasthan?",
+      "options": [
+        "Jaipur / जयपुर",
+        "Jodhpur / जोधपुर",
+        "Udaipur / उदयपुर",
+        "Ajmer / अजमेर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss148",
+      "tag": "GK",
+      "hi": "लीप वर्ष में कितने दिन होते हैं?",
+      "en": "How many days are there in a leap year?",
+      "options": [
+        "366",
+        "365",
+        "364",
+        "367"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss149",
+      "tag": "GK",
+      "hi": "9 सेमी भुजा वाले वर्ग का परिमाप कितना है?",
+      "en": "What is the perimeter of a square with side 9 cm?",
+      "options": [
+        "36 cm",
+        "18 cm",
+        "81 cm",
+        "27 cm"
+      ],
+      "answer": 0
     }
   ]
 }

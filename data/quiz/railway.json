@@ -1925,6 +1925,58 @@
         "Steel / इस्पात"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra149",
+      "tag": "Science",
+      "hi": "चाँदी का रासायनिक प्रतीक क्या है?",
+      "en": "What is the chemical symbol of silver?",
+      "options": [
+        "Ag",
+        "Au",
+        "Si",
+        "Sl"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra150",
+      "tag": "Science",
+      "hi": "सूर्य से तीसरा ग्रह कौन-सा है?",
+      "en": "Which planet is third from the Sun?",
+      "options": [
+        "Earth / पृथ्वी",
+        "Venus / शुक्र",
+        "Mars / मंगल",
+        "Mercury / बुध"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra151",
+      "tag": "Science",
+      "hi": "ऊर्जा का SI मात्रक क्या है?",
+      "en": "What is the SI unit of energy?",
+      "options": [
+        "Joule / जूल",
+        "Newton / न्यूटन",
+        "Watt / वाट",
+        "Pascal / पास्कल"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra152",
+      "tag": "Science",
+      "hi": "विश्व का सबसे बड़ा स्तनधारी कौन-सा है?",
+      "en": "Which is the largest mammal in the world?",
+      "options": [
+        "Blue whale / ब्लू व्हेल",
+        "African elephant / अफ्रीकी हाथी",
+        "Giraffe / जिराफ",
+        "Hippopotamus / दरियाई घोड़ा"
+      ],
+      "answer": 0
     }
   ]
 }
