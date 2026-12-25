@@ -1938,6 +1938,71 @@
         "540°"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi150",
+      "tag": "Geography",
+      "hi": "बिहार की उत्तरी सीमा किस पड़ोसी देश से लगती है?",
+      "en": "Which neighbouring country does Bihar's northern border touch?",
+      "options": [
+        "Nepal / नेपाल",
+        "Bhutan / भूटान",
+        "Sri Lanka / श्रीलंका",
+        "Myanmar / म्यांमार"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi151",
+      "tag": "Maths",
+      "hi": "9 × 9 कितना होता है?",
+      "en": "What is 9 × 9?",
+      "options": [
+        "81",
+        "72",
+        "99",
+        "89"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi152",
+      "tag": "Science",
+      "hi": "पृथ्वी को सूर्य से मुख्यतः क्या मिलता है?",
+      "en": "What does Earth mainly receive from the Sun?",
+      "options": [
+        "Light and heat / प्रकाश और ऊष्मा",
+        "Sound / ध्वनि",
+        "Water / जल",
+        "Oxygen / ऑक्सीजन"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi153",
+      "tag": "Maths",
+      "hi": "3 दर्जन में कुल कितनी वस्तुएँ होती हैं?",
+      "en": "How many items are there in 3 dozen?",
+      "options": [
+        "36",
+        "30",
+        "33",
+        "39"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi154",
+      "tag": "GK",
+      "hi": "भारतीय ध्वज के अशोक चक्र में कितनी तीलियाँ होती हैं?",
+      "en": "How many spokes does the Ashoka Chakra on the Indian flag have?",
+      "options": [
+        "24",
+        "12",
+        "16",
+        "32"
+      ],
+      "answer": 0
     }
   ]
 }

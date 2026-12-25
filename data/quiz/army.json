@@ -2042,6 +2042,71 @@
         "90"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar158",
+      "tag": "GK",
+      "hi": "भारत के राष्ट्रीय ध्वज के मध्य में कौन सा चक्र होता है?",
+      "en": "Which wheel is in the centre of India's national flag?",
+      "options": [
+        "Ashoka Chakra / अशोक चक्र",
+        "Sudarshan Chakra / सुदर्शन चक्र",
+        "Spinning wheel / चरखा",
+        "Ship wheel / जहाज का पहिया"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar159",
+      "tag": "Maths",
+      "hi": "5 × 12 कितना होता है?",
+      "en": "What is 5 × 12?",
+      "options": [
+        "60",
+        "50",
+        "72",
+        "65"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar160",
+      "tag": "Science",
+      "hi": "मनुष्य के हृदय में कितने कक्ष होते हैं?",
+      "en": "How many chambers are there in the human heart?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar161",
+      "tag": "Maths",
+      "hi": "1 किलोमीटर में कितने मीटर होते हैं?",
+      "en": "How many metres are there in 1 kilometre?",
+      "options": [
+        "1000",
+        "100",
+        "10",
+        "10000"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar162",
+      "tag": "Science",
+      "hi": "साँस लेने में मनुष्य को जीवित रहने के लिए कौन सी गैस चाहिए?",
+      "en": "Which gas do humans need to breathe in to live?",
+      "options": [
+        "Oxygen / ऑक्सीजन",
+        "Nitrogen / नाइट्रोजन",
+        "Helium / हीलियम",
+        "Hydrogen / हाइड्रोजन"
+      ],
+      "answer": 0
     }
   ]
 }

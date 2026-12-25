@@ -1977,6 +1977,71 @@
         "Hippopotamus / दरियाई घोड़ा"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra153",
+      "tag": "Science",
+      "hi": "फीमर, मानव शरीर की सबसे बड़ी हड्डी, शरीर के किस भाग में होती है?",
+      "en": "The femur, the largest bone of the human body, is found in which part?",
+      "options": [
+        "Thigh / जांघ",
+        "Arm / भुजा",
+        "Skull / खोपड़ी",
+        "Foot / पैर"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra154",
+      "tag": "Maths",
+      "hi": "8 × 7 कितना होता है?",
+      "en": "What is 8 × 7?",
+      "options": [
+        "56",
+        "54",
+        "48",
+        "63"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra155",
+      "tag": "Science",
+      "hi": "पौधों की पत्तियों को हरा रंग किस वर्णक से मिलता है?",
+      "en": "Which pigment gives leaves their green colour?",
+      "options": [
+        "Chlorophyll / क्लोरोफिल",
+        "Haemoglobin / हीमोग्लोबिन",
+        "Melanin / मेलानिन",
+        "Insulin / इंसुलिन"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra156",
+      "tag": "Science",
+      "hi": "जल का रासायनिक सूत्र कौन सा है?",
+      "en": "Which is the chemical formula of water?",
+      "options": [
+        "H₂O",
+        "CO₂",
+        "O₂",
+        "NaCl"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra157",
+      "tag": "Geography",
+      "hi": "भारत के राष्ट्रीय ध्वज में सबसे नीचे किस रंग की पट्टी होती है?",
+      "en": "Which colour is the bottom band of the Indian national flag?",
+      "options": [
+        "Green / हरा",
+        "Saffron / केसरिया",
+        "White / सफेद",
+        "Blue / नीला"
+      ],
+      "answer": 0
     }
   ]
 }

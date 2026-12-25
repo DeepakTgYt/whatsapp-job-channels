@@ -1938,6 +1938,71 @@
         "27 cm"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss150",
+      "tag": "GK",
+      "hi": "भारत का राष्ट्रीय पक्षी कौन सा है?",
+      "en": "Which is the national bird of India?",
+      "options": [
+        "Peacock / मोर",
+        "Sparrow / गौरैया",
+        "Parrot / तोता",
+        "Crow / कौआ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss151",
+      "tag": "Maths",
+      "hi": "15 + 27 कितना होता है?",
+      "en": "What is 15 + 27?",
+      "options": [
+        "42",
+        "32",
+        "43",
+        "52"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss152",
+      "tag": "Science",
+      "hi": "पृथ्वी का एकमात्र प्राकृतिक उपग्रह कौन सा है?",
+      "en": "What is the only natural satellite of Earth?",
+      "options": [
+        "Moon / चंद्रमा",
+        "Mars / मंगल",
+        "Sun / सूर्य",
+        "Venus / शुक्र"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss153",
+      "tag": "Maths",
+      "hi": "एक दिन में कितने घंटे होते हैं?",
+      "en": "How many hours are there in one day?",
+      "options": [
+        "24",
+        "12",
+        "60",
+        "48"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss154",
+      "tag": "Geography",
+      "hi": "भारत की राजधानी किस शहर में स्थित है?",
+      "en": "In which city is the capital of India located?",
+      "options": [
+        "New Delhi / नई दिल्ली",
+        "Mumbai / मुंबई",
+        "Kolkata / कोलकाता",
+        "Chennai / चेन्नई"
+      ],
+      "answer": 0
     }
   ]
 }
