@@ -2107,6 +2107,58 @@
         "Hydrogen / हाइड्रोजन"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar163",
+      "tag": "GK",
+      "hi": "भारत की राष्ट्रीय नदी कौन सी है?",
+      "en": "Which is the National River of India?",
+      "options": [
+        "Ganga / गंगा",
+        "Yamuna / यमुना",
+        "Godavari / गोदावरी",
+        "Narmada / नर्मदा"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar164",
+      "tag": "GK",
+      "hi": "राष्ट्रपिता के रूप में किसे जाना जाता है?",
+      "en": "Who is known as the 'Father of the Nation' of India?",
+      "options": [
+        "Mahatma Gandhi / महात्मा गांधी",
+        "Jawaharlal Nehru / जवाहरलाल नेहरू",
+        "Subhas Chandra Bose / सुभाष चंद्र बोस",
+        "Sardar Patel / सरदार पटेल"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar165",
+      "tag": "Maths",
+      "hi": "एक आयत के चारों कोणों का योग कितना होता है?",
+      "en": "What is the sum of all four angles of a rectangle?",
+      "options": [
+        "360°",
+        "180°",
+        "270°",
+        "90°"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar166",
+      "tag": "Maths",
+      "hi": "एक घंटे में कितने सेकंड होते हैं?",
+      "en": "How many seconds are there in one hour?",
+      "options": [
+        "3600",
+        "600",
+        "6000",
+        "360"
+      ],
+      "answer": 0
     }
   ]
 }

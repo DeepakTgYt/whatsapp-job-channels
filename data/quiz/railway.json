@@ -2042,6 +2042,45 @@
         "Blue / नीला"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra158",
+      "tag": "Science",
+      "hi": "ताँबे का रासायनिक प्रतीक क्या है?",
+      "en": "What is the chemical symbol of copper?",
+      "options": [
+        "Cu",
+        "Co",
+        "Ca",
+        "Cr"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra159",
+      "tag": "Science",
+      "hi": "पोटैशियम का रासायनिक प्रतीक क्या है?",
+      "en": "What is the chemical symbol of potassium?",
+      "options": [
+        "K",
+        "P",
+        "Po",
+        "Pt"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra160",
+      "tag": "Science",
+      "hi": "पौधों में भोजन बनाने का मुख्य कार्य किस भाग में होता है?",
+      "en": "In which part of a plant is food mainly made?",
+      "options": [
+        "Leaves / पत्तियाँ",
+        "Roots / जड़ें",
+        "Stem / तना",
+        "Flower / फूल"
+      ],
+      "answer": 0
     }
   ]
 }

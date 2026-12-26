@@ -2003,6 +2003,58 @@
         "Chennai / चेन्नई"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss155",
+      "tag": "GK",
+      "hi": "'रामचरितमानस' के रचयिता कौन हैं?",
+      "en": "Who wrote the 'Ramcharitmanas'?",
+      "options": [
+        "Tulsidas / तुलसीदास",
+        "Surdas / सूरदास",
+        "Kabir / कबीर",
+        "Valmiki / वाल्मीकि"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss156",
+      "tag": "GK",
+      "hi": "विश्व में कुल कितने महाद्वीप माने जाते हैं?",
+      "en": "How many continents are conventionally counted in the world?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss157",
+      "tag": "Maths",
+      "hi": "षट्भुज (हेक्सागन) की कितनी भुजाएँ होती हैं?",
+      "en": "How many sides does a hexagon have?",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss158",
+      "tag": "Geography",
+      "hi": "जापान की राजधानी कौन सी है?",
+      "en": "What is the capital of Japan?",
+      "options": [
+        "Tokyo / टोक्यो",
+        "Beijing / बीजिंग",
+        "Seoul / सियोल",
+        "Bangkok / बैंकॉक"
+      ],
+      "answer": 0
     }
   ]
 }

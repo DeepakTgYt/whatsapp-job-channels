@@ -2003,6 +2003,58 @@
         "32"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi155",
+      "tag": "GK",
+      "hi": "इंद्रधनुष में कितने रंग होते हैं?",
+      "en": "How many colours are there in a rainbow?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi156",
+      "tag": "Maths",
+      "hi": "सबसे छोटी अभाज्य संख्या कौन सी है?",
+      "en": "Which is the smallest prime number?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi157",
+      "tag": "GK",
+      "hi": "सूर्य किस दिशा में अस्त होता है?",
+      "en": "In which direction does the Sun set?",
+      "options": [
+        "West / पश्चिम",
+        "East / पूर्व",
+        "North / उत्तर",
+        "South / दक्षिण"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi158",
+      "tag": "GK",
+      "hi": "एक सप्ताह में कितने दिन होते हैं?",
+      "en": "How many days are there in a week?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 0
     }
   ]
 }
