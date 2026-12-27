@@ -2081,6 +2081,58 @@
         "Flower / फूल"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra161",
+      "tag": "Science",
+      "hi": "ध्वनि की तीव्रता किस इकाई में मापी जाती है?",
+      "en": "In which unit is the loudness of sound measured?",
+      "options": [
+        "Newton",
+        "Decibel",
+        "Watt",
+        "Hertz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ra162",
+      "tag": "Science",
+      "hi": "पानी का क्वथनांक समुद्र तल पर कितना होता है?",
+      "en": "At sea level, what is the boiling point of water?",
+      "options": [
+        "50°C",
+        "90°C",
+        "100°C",
+        "110°C"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ra163",
+      "tag": "Maths",
+      "hi": "एक आयत की लंबाई 8 और चौड़ाई 5 है, क्षेत्रफल क्या होगा?",
+      "en": "A rectangle has length 8 and breadth 5. What is its area?",
+      "options": [
+        "45",
+        "40",
+        "13",
+        "26"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ra164",
+      "tag": "Science",
+      "hi": "मानव शरीर में रक्त को पंप करने वाला अंग कौन सा है?",
+      "en": "Which organ pumps blood in the human body?",
+      "options": [
+        "Lungs",
+        "Heart",
+        "Kidney",
+        "Liver"
+      ],
+      "answer": 1
     }
   ]
 }

@@ -2055,6 +2055,45 @@
         "Bangkok / बैंकॉक"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss159",
+      "tag": "Science",
+      "hi": "पौधे प्रकाश संश्लेषण में कौन सी गैस ग्रहण करते हैं?",
+      "en": "Which gas do plants take in for photosynthesis?",
+      "options": [
+        "Hydrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ss160",
+      "tag": "Polity",
+      "hi": "भारत का राष्ट्रीय पशु कौन सा है?",
+      "en": "Which is the national animal of India?",
+      "options": [
+        "Bengal tiger",
+        "Lion",
+        "Leopard",
+        "Elephant"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss161",
+      "tag": "GK",
+      "hi": "एक वर्ष में कितने महीने होते हैं?",
+      "en": "How many months are there in a year?",
+      "options": [
+        "13",
+        "12",
+        "11",
+        "10"
+      ],
+      "answer": 1
     }
   ]
 }

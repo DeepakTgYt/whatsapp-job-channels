@@ -2159,6 +2159,58 @@
         "360"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar167",
+      "tag": "GK",
+      "hi": "राष्ट्रीय ध्वज की सबसे ऊपरी पट्टी का रंग कौन सा है?",
+      "en": "Which colour is the top band of the Indian national flag?",
+      "options": [
+        "Blue",
+        "Saffron",
+        "White",
+        "Green"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ar168",
+      "tag": "Maths",
+      "hi": "1 घंटे में कितने मिनट होते हैं?",
+      "en": "How many minutes are there in one hour?",
+      "options": [
+        "24",
+        "60",
+        "30",
+        "100"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ar169",
+      "tag": "GK",
+      "hi": "भारत का राष्ट्रगान 'जन गण मन' किसने लिखा?",
+      "en": "Who wrote India's national anthem 'Jana Gana Mana'?",
+      "options": [
+        "Bankim Chandra Chatterjee",
+        "Sarojini Naidu",
+        "Subramania Bharati",
+        "Rabindranath Tagore"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ar170",
+      "tag": "Maths",
+      "hi": "100 का 10% कितना होता है?",
+      "en": "What is 10% of 100?",
+      "options": [
+        "100",
+        "10",
+        "1",
+        "20"
+      ],
+      "answer": 1
     }
   ]
 }

@@ -2055,6 +2055,45 @@
         "8"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi159",
+      "tag": "Bihar",
+      "hi": "बोधगया किस धर्म का प्रमुख तीर्थ है, जहाँ बुद्ध को ज्ञान मिला?",
+      "en": "Bodh Gaya, where Buddha attained enlightenment, is a major pilgrimage site of which religion?",
+      "options": [
+        "Sikhism",
+        "Jainism",
+        "Islam",
+        "Buddhism"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "bi160",
+      "tag": "Maths",
+      "hi": "12 का दोगुना कितना होता है?",
+      "en": "What is double of 12?",
+      "options": [
+        "22",
+        "36",
+        "24",
+        "14"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "bi161",
+      "tag": "GK",
+      "hi": "भारत का राष्ट्रीय पुष्प कौन सा है?",
+      "en": "Which is the national flower of India?",
+      "options": [
+        "Rose",
+        "Sunflower",
+        "Lotus",
+        "Marigold"
+      ],
+      "answer": 2
     }
   ]
 }
