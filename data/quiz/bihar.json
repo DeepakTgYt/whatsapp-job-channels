@@ -2094,6 +2094,58 @@
         "Marigold"
       ],
       "answer": 2
+    },
+    {
+      "id": "bi162",
+      "tag": "Geography",
+      "hi": "बिहार की सीमा किस देश से लगती है?",
+      "en": "Which country shares a border with Bihar?",
+      "options": [
+        "Nepal",
+        "Bhutan",
+        "Bangladesh",
+        "Myanmar"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi163",
+      "tag": "History",
+      "hi": "बोधगया (बिहार) किस धर्म के संस्थापक से जुड़ा है, जहाँ उन्हें ज्ञान प्राप्त हुआ?",
+      "en": "Bodh Gaya in Bihar is where which great teacher attained enlightenment?",
+      "options": [
+        "Gautama Buddha",
+        "Mahavira",
+        "Guru Nanak",
+        "Adi Shankaracharya"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi164",
+      "tag": "GK",
+      "hi": "बिहार की राजधानी किस नदी के किनारे बसी है?",
+      "en": "On the banks of which river is Patna, the capital of Bihar, located?",
+      "options": [
+        "Ganga",
+        "Narmada",
+        "Godavari",
+        "Krishna"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi165",
+      "tag": "Science",
+      "hi": "हीरा किस तत्व का शुद्ध रूप है?",
+      "en": "Diamond is a pure form of which element?",
+      "options": [
+        "Carbon",
+        "Silicon",
+        "Sulphur",
+        "Iron"
+      ],
+      "answer": 0
     }
   ]
 }

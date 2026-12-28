@@ -2211,6 +2211,58 @@
         "20"
       ],
       "answer": 1
+    },
+    {
+      "id": "ar171",
+      "tag": "GK",
+      "hi": "भारतीय सेना दिवस हर साल किस तारीख को मनाया जाता है?",
+      "en": "On which date is Indian Army Day celebrated every year?",
+      "options": [
+        "15 January",
+        "26 January",
+        "15 August",
+        "2 October"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar172",
+      "tag": "Maths",
+      "hi": "100 का 25% कितना होता है?",
+      "en": "What is 25% of 100?",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "50"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ar173",
+      "tag": "Science",
+      "hi": "बल का SI मात्रक क्या है?",
+      "en": "What is the SI unit of force?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ar174",
+      "tag": "Geography",
+      "hi": "भारत का सबसे बड़ा राज्य क्षेत्रफल में कौन सा है?",
+      "en": "Which is the largest Indian state by area?",
+      "options": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "answer": 0
     }
   ]
 }

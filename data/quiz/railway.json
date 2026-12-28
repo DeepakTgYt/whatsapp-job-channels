@@ -2133,6 +2133,58 @@
         "Liver"
       ],
       "answer": 1
+    },
+    {
+      "id": "ra165",
+      "tag": "Science",
+      "hi": "ध्वनि की गति किस माध्यम में सबसे अधिक होती है?",
+      "en": "In which medium does sound travel fastest?",
+      "options": [
+        "Air",
+        "Water",
+        "Steel",
+        "Vacuum"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ra166",
+      "tag": "Maths",
+      "hi": "एक समकोण त्रिभुज में सबसे बड़े कोण का माप कितना होता है?",
+      "en": "What is the measure of the right angle in a right-angled triangle?",
+      "options": [
+        "45°",
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ra167",
+      "tag": "GK",
+      "hi": "एक दिन में कितने मिनट होते हैं?",
+      "en": "How many minutes are there in one day?",
+      "options": [
+        "1240",
+        "1440",
+        "1640",
+        "1340"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ra168",
+      "tag": "Geography",
+      "hi": "हिमालय पर्वत श्रृंखला का सर्वोच्च शिखर कौन सा है?",
+      "en": "Which is the highest peak of the Himalayas?",
+      "options": [
+        "K2",
+        "Mount Everest",
+        "Kanchenjunga",
+        "Nanda Devi"
+      ],
+      "answer": 1
     }
   ]
 }
