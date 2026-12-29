@@ -2263,6 +2263,58 @@
         "Uttar Pradesh"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar175",
+      "tag": "Defence",
+      "hi": "NCC का पूरा नाम क्या है?",
+      "en": "What is the full form of NCC?",
+      "options": [
+        "National Cadet Corps",
+        "National Combat Corps",
+        "National Civil Corps",
+        "National Cadet Command"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar176",
+      "tag": "Defence",
+      "hi": "भारतीय वायुसेना दिवस हर वर्ष किस तारीख को मनाया जाता है?",
+      "en": "On which date is Indian Air Force Day celebrated every year?",
+      "options": [
+        "8 October",
+        "15 January",
+        "4 December",
+        "1 November"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar177",
+      "tag": "Defence",
+      "hi": "भारतीय नौसेना दिवस हर वर्ष किस तारीख को मनाया जाता है?",
+      "en": "On which date is Indian Navy Day celebrated every year?",
+      "options": [
+        "4 December",
+        "8 October",
+        "15 January",
+        "26 July"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar178",
+      "tag": "Defence",
+      "hi": "भारतीय सेना का सर्वोच्च (मानद) पद कौन-सा है?",
+      "en": "Which is the highest (honorary) rank in the Indian Army?",
+      "options": [
+        "Field Marshal / फील्ड मार्शल",
+        "General / जनरल",
+        "Brigadier / ब्रिगेडियर",
+        "Colonel / कर्नल"
+      ],
+      "answer": 0
     }
   ]
 }

@@ -2146,6 +2146,45 @@
         "Iron"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi166",
+      "tag": "BiharGK",
+      "hi": "छठ पूजा में किस देवता की उपासना की जाती है?",
+      "en": "Which deity is worshipped in Chhath Puja?",
+      "options": [
+        "Surya (Sun) / सूर्य",
+        "Indra / इंद्र",
+        "Vayu / वायु",
+        "Agni / अग्नि"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi167",
+      "tag": "BiharGK",
+      "hi": "मधुबनी चित्रकला मूल रूप से किस राज्य की लोक कला है?",
+      "en": "Madhubani painting is originally a folk art of which state?",
+      "options": [
+        "Bihar",
+        "Punjab",
+        "Kerala",
+        "Gujarat"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi168",
+      "tag": "BiharGK",
+      "hi": "प्राचीन नालंदा महाविहार वर्तमान में किस राज्य में स्थित है?",
+      "en": "In which present-day state is the ancient Nalanda Mahavihara located?",
+      "options": [
+        "Bihar",
+        "Odisha",
+        "West Bengal",
+        "Assam"
+      ],
+      "answer": 0
     }
   ]
 }

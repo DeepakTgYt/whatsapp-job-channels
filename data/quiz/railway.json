@@ -2185,6 +2185,32 @@
         "Nanda Devi"
       ],
       "answer": 1
+    },
+    {
+      "id": "ra169",
+      "tag": "Science",
+      "hi": "हमारे सौरमंडल में कितने ग्रह हैं?",
+      "en": "How many planets are there in our Solar System?",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra170",
+      "tag": "Science",
+      "hi": "पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में कौन-सी गैस है?",
+      "en": "Which gas is the most abundant in Earth's atmosphere?",
+      "options": [
+        "Nitrogen / नाइट्रोजन",
+        "Oxygen / ऑक्सीजन",
+        "Carbon dioxide / कार्बन डाइऑक्साइड",
+        "Hydrogen / हाइड्रोजन"
+      ],
+      "answer": 0
     }
   ]
 }

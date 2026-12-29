@@ -2120,6 +2120,58 @@
         "256"
       ],
       "answer": 1
+    },
+    {
+      "id": "ss164",
+      "tag": "GK",
+      "hi": "कर्नाटक की राजधानी क्या है?",
+      "en": "What is the capital of Karnataka?",
+      "options": [
+        "Bengaluru",
+        "Mysuru",
+        "Hubballi",
+        "Mangaluru"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss165",
+      "tag": "GK",
+      "hi": "कौन-सा ग्रह 'लाल ग्रह' कहलाता है?",
+      "en": "Which planet is known as the 'Red Planet'?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss166",
+      "tag": "GK",
+      "hi": "विश्व का सबसे बड़ा महासागर कौन-सा है?",
+      "en": "Which is the largest ocean in the world?",
+      "options": [
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss167",
+      "tag": "GK",
+      "hi": "क्रिकेट की एक टीम में मैदान पर कितने खिलाड़ी खेलते हैं?",
+      "en": "How many players of one team play on the field in cricket?",
+      "options": [
+        "11",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 0
     }
   ]
 }
