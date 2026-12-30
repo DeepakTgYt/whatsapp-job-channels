@@ -2172,6 +2172,58 @@
         "12"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss168",
+      "tag": "Geography",
+      "hi": "दुनिया की सबसे लंबी नदी कौन-सी मानी जाती है?",
+      "en": "Which is generally considered the longest river in the world?",
+      "options": [
+        "Nile / नील",
+        "Amazon / अमेज़न",
+        "Ganga / गंगा",
+        "Yangtze / यांग्त्ज़ी"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss169",
+      "tag": "Polity",
+      "hi": "संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
+      "en": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+      "options": [
+        "Dr. B. R. Ambedkar",
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Dr. Rajendra Prasad"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss170",
+      "tag": "History",
+      "hi": "'अभिज्ञानशाकुंतलम्' के रचयिता कौन हैं?",
+      "en": "Who is the author of 'Abhijnanashakuntalam'?",
+      "options": [
+        "Kalidasa / कालिदास",
+        "Banabhatta / बाणभट्ट",
+        "Bhasa / भास",
+        "Tulsidas / तुलसीदास"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss171",
+      "tag": "GK",
+      "hi": "'भारत के लौह पुरुष' के नाम से किसे जाना जाता है?",
+      "en": "Who is known as the 'Iron Man of India'?",
+      "options": [
+        "Sardar Vallabhbhai Patel",
+        "Subhas Chandra Bose",
+        "Lala Lajpat Rai",
+        "Bhagat Singh"
+      ],
+      "answer": 0
     }
   ]
 }

@@ -2185,6 +2185,58 @@
         "Assam"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi169",
+      "tag": "Bihar",
+      "hi": "पटना का प्राचीन नाम क्या था?",
+      "en": "What was the ancient name of Patna?",
+      "options": [
+        "Pataliputra / पाटलिपुत्र",
+        "Rajagriha / राजगृह",
+        "Vaishali / वैशाली",
+        "Champa / चंपा"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi170",
+      "tag": "Bihar",
+      "hi": "बिहार को बंगाल प्रेसीडेंसी से अलग कर अलग प्रांत किस वर्ष बनाया गया?",
+      "en": "In which year was Bihar separated from Bengal as a separate province (with Orissa)?",
+      "options": [
+        "1912",
+        "1905",
+        "1920",
+        "1935"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi171",
+      "tag": "History",
+      "hi": "पाटलिपुत्र किस प्राचीन साम्राज्य की राजधानी थी, जिसकी स्थापना चंद्रगुप्त मौर्य ने की?",
+      "en": "Pataliputra was the capital of which empire founded by Chandragupta Maurya?",
+      "options": [
+        "Mauryan Empire / मौर्य साम्राज्य",
+        "Gupta Empire / गुप्त साम्राज्य",
+        "Mughal Empire / मुगल साम्राज्य",
+        "Kushan Empire / कुषाण साम्राज्य"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi172",
+      "tag": "Geography",
+      "hi": "ब्रह्मपुत्र नदी भारत में किस राज्य से होकर बहती है?",
+      "en": "Through which of these states does the Brahmaputra flow?",
+      "options": [
+        "Assam / असम",
+        "Punjab / पंजाब",
+        "Rajasthan / राजस्थान",
+        "Gujarat / गुजरात"
+      ],
+      "answer": 0
     }
   ]
 }

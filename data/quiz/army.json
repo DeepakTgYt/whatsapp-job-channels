@@ -2315,6 +2315,58 @@
         "Colonel / कर्नल"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar179",
+      "tag": "Geography",
+      "hi": "अरावली पर्वतमाला किस प्रकार के पर्वतों में गिनी जाती है?",
+      "en": "The Aravalli range is which kind of mountain?",
+      "options": [
+        "Fold mountains / वलित पर्वत",
+        "Volcanic cones / ज्वालामुखी पर्वत",
+        "Coral reefs / प्रवाल भित्तियाँ",
+        "Sand dunes / रेत के टीले"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar180",
+      "tag": "Geography",
+      "hi": "चंबल नदी किस नदी की सहायक नदी है?",
+      "en": "The Chambal river is a tributary of which river?",
+      "options": [
+        "Yamuna / यमुना",
+        "Narmada / नर्मदा",
+        "Godavari / गोदावरी",
+        "Krishna / कृष्णा"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar181",
+      "tag": "Maths",
+      "hi": "2 के ठीक बाद आने वाली अभाज्य संख्या कौन-सी है?",
+      "en": "Which prime number comes right after 2?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "9"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar182",
+      "tag": "Science",
+      "hi": "मानव रक्त का लाल रंग किस वर्णक के कारण होता है?",
+      "en": "The red colour of human blood is due to which pigment?",
+      "options": [
+        "Haemoglobin / हीमोग्लोबिन",
+        "Chlorophyll / क्लोरोफिल",
+        "Melanin / मेलेनिन",
+        "Keratin / केराटिन"
+      ],
+      "answer": 0
     }
   ]
 }

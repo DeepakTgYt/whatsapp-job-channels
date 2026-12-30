@@ -2211,6 +2211,32 @@
         "Hydrogen / हाइड्रोजन"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra171",
+      "tag": "Science",
+      "hi": "पृथ्वी पर गुरुत्वीय त्वरण का मान लगभग कितना होता है?",
+      "en": "What is the approximate value of acceleration due to gravity on Earth?",
+      "options": [
+        "9.8 m/s²",
+        "8.9 m/s²",
+        "10.8 m/s²",
+        "6.7 m/s²"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra172",
+      "tag": "Science",
+      "hi": "'रमन प्रभाव' की खोज किस भारतीय वैज्ञानिक ने की?",
+      "en": "Which Indian scientist discovered the 'Raman Effect'?",
+      "options": [
+        "C. V. Raman",
+        "H. J. Bhabha",
+        "Vikram Sarabhai",
+        "S. N. Bose"
+      ],
+      "answer": 0
     }
   ]
 }
