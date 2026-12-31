@@ -2237,6 +2237,58 @@
         "S. N. Bose"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra173",
+      "tag": "Chemistry",
+      "hi": "सीसा (Lead) का रासायनिक प्रतीक क्या है?",
+      "en": "What is the chemical symbol of lead?",
+      "options": [
+        "Pb",
+        "Ld",
+        "Le",
+        "Sn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra174",
+      "tag": "Physics",
+      "hi": "विद्युत आवेश का SI मात्रक क्या है?",
+      "en": "What is the SI unit of electric charge?",
+      "options": [
+        "Coulomb / कूलॉम",
+        "Ampere / एम्पीयर",
+        "Volt / वोल्ट",
+        "Ohm / ओम"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra175",
+      "tag": "Biology",
+      "hi": "मानव शरीर की सबसे छोटी हड्डी कौन-सी है?",
+      "en": "Which is the smallest bone in the human body?",
+      "options": [
+        "Stapes / स्टेपीज़ (कान)",
+        "Femur / फीमर",
+        "Radius / रेडियस",
+        "Tibia / टिबिया"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra176",
+      "tag": "Chemistry",
+      "hi": "कार्बन डाइऑक्साइड का रासायनिक सूत्र क्या है?",
+      "en": "What is the chemical formula of carbon dioxide?",
+      "options": [
+        "CO₂",
+        "CO",
+        "C₂O",
+        "CH₄"
+      ],
+      "answer": 0
     }
   ]
 }

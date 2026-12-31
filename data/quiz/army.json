@@ -2367,6 +2367,58 @@
         "Keratin / केराटिन"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar183",
+      "tag": "Army",
+      "hi": "भारतीय सेना में कर्नल से ठीक ऊपर का रैंक कौन-सा है?",
+      "en": "Which Indian Army rank is immediately above Colonel?",
+      "options": [
+        "Brigadier / ब्रिगेडियर",
+        "Major / मेजर",
+        "Lieutenant Colonel / लेफ्टिनेंट कर्नल",
+        "Captain / कैप्टन"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar184",
+      "tag": "Army",
+      "hi": "NDA का पूरा नाम क्या है?",
+      "en": "What is the full form of NDA (the academy)?",
+      "options": [
+        "National Defence Academy",
+        "National Danger Academy",
+        "New Defence Association",
+        "National Duty Academy"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar185",
+      "tag": "GK",
+      "hi": "भारतीय तिरंगे की बीच वाली पट्टी का रंग क्या है?",
+      "en": "What is the colour of the middle band of the Indian national flag?",
+      "options": [
+        "White / सफेद",
+        "Saffron / केसरिया",
+        "Green / हरा",
+        "Blue / नीला"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar186",
+      "tag": "Army",
+      "hi": "ITBP का पूरा नाम क्या है?",
+      "en": "What is the full form of ITBP?",
+      "options": [
+        "Indo-Tibetan Border Police",
+        "Indian Tibet Border Patrol",
+        "Indo-Tibetan Battle Police",
+        "Indian Territorial Border Police"
+      ],
+      "answer": 0
     }
   ]
 }

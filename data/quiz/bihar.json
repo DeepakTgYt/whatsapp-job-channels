@@ -2237,6 +2237,58 @@
         "Gujarat / गुजरात"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi173",
+      "tag": "GK",
+      "hi": "झारखंड की राजधानी कौन-सी है?",
+      "en": "What is the capital of Jharkhand?",
+      "options": [
+        "Ranchi / रांची",
+        "Jamshedpur / जमशेदपुर",
+        "Dhanbad / धनबाद",
+        "Bokaro / बोकारो"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi174",
+      "tag": "GK",
+      "hi": "ओडिशा की राजधानी कौन-सी है?",
+      "en": "What is the capital of Odisha?",
+      "options": [
+        "Bhubaneswar / भुवनेश्वर",
+        "Cuttack / कटक",
+        "Puri / पुरी",
+        "Rourkela / राउरकेला"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi175",
+      "tag": "Maths",
+      "hi": "पंचभुज (pentagon) के सभी आंतरिक कोणों का योग कितना होता है?",
+      "en": "What is the sum of all interior angles of a pentagon?",
+      "options": [
+        "540°",
+        "360°",
+        "720°",
+        "450°"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi176",
+      "tag": "GK",
+      "hi": "मध्य प्रदेश की राजधानी कौन-सी है?",
+      "en": "What is the capital of Madhya Pradesh?",
+      "options": [
+        "Bhopal / भोपाल",
+        "Indore / इंदौर",
+        "Gwalior / ग्वालियर",
+        "Jabalpur / जबलपुर"
+      ],
+      "answer": 0
     }
   ]
 }

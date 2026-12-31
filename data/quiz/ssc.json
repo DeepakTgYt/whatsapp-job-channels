@@ -2224,6 +2224,58 @@
         "Bhagat Singh"
       ],
       "answer": 0
+    },
+    {
+      "id": "ss172",
+      "tag": "GK",
+      "hi": "भारत की पहली महिला राष्ट्रपति कौन थीं?",
+      "en": "Who was the first woman President of India?",
+      "options": [
+        "Pratibha Patil / प्रतिभा पाटिल",
+        "Sarojini Naidu / सरोजिनी नायडू",
+        "Indira Gandhi / इंदिरा गांधी",
+        "Sucheta Kripalani / सुचेता कृपलानी"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss173",
+      "tag": "History",
+      "hi": "दिल्ली का लाल किला किस मुगल बादशाह ने बनवाया?",
+      "en": "Which Mughal emperor built the Red Fort in Delhi?",
+      "options": [
+        "Shah Jahan / शाहजहाँ",
+        "Akbar / अकबर",
+        "Humayun / हुमायूँ",
+        "Aurangzeb / औरंगज़ेब"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss174",
+      "tag": "Literature",
+      "hi": "'मेघदूतम्' के रचयिता कौन हैं?",
+      "en": "Who is the author of 'Meghaduta'?",
+      "options": [
+        "Kalidasa / कालिदास",
+        "Bhasa / भास",
+        "Banabhatta / बाणभट्ट",
+        "Jayadeva / जयदेव"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ss175",
+      "tag": "Maths",
+      "hi": "15 का वर्ग (square) कितना होता है?",
+      "en": "What is the square of 15?",
+      "options": [
+        "225",
+        "215",
+        "235",
+        "250"
+      ],
+      "answer": 0
     }
   ]
 }
