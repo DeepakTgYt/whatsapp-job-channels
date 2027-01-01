@@ -2289,6 +2289,45 @@
         "Jabalpur / जबलपुर"
       ],
       "answer": 0
+    },
+    {
+      "id": "bi177",
+      "tag": "GK",
+      "hi": "छत्तीसगढ़ की राजधानी कौन-सी है?",
+      "en": "What is the capital of Chhattisgarh?",
+      "options": [
+        "Bilaspur / बिलासपुर",
+        "Korba / कोरबा",
+        "Raipur / रायपुर",
+        "Bhilai / भिलाई"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "bi178",
+      "tag": "GK",
+      "hi": "एक वर्ष में सामान्यतः कितने दिन होते हैं?",
+      "en": "How many days are there in a non-leap year?",
+      "options": [
+        "360",
+        "365",
+        "366",
+        "364"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "bi179",
+      "tag": "GK",
+      "hi": "भारत की राजधानी कौन-सी है?",
+      "en": "Which city is the capital of India?",
+      "options": [
+        "Chennai / चेन्नई",
+        "New Delhi / नई दिल्ली",
+        "Mumbai / मुंबई",
+        "Kolkata / कोलकाता"
+      ],
+      "answer": 1
     }
   ]
 }

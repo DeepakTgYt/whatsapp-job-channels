@@ -2419,6 +2419,32 @@
         "Indian Territorial Border Police"
       ],
       "answer": 0
+    },
+    {
+      "id": "ar187",
+      "tag": "Army",
+      "hi": "एक दिन में कितने घंटे होते हैं?",
+      "en": "How many hours are there in a day?",
+      "options": [
+        "24",
+        "48",
+        "12",
+        "36"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ar188",
+      "tag": "Army",
+      "hi": "भारत का राष्ट्रीय पक्षी कौन-सा है?",
+      "en": "Which is the national bird of India?",
+      "options": [
+        "Crow",
+        "Sparrow",
+        "Parrot",
+        "Peacock"
+      ],
+      "answer": 3
     }
   ]
 }

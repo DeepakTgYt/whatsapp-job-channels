@@ -2289,6 +2289,58 @@
         "CH₄"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra177",
+      "tag": "Science",
+      "hi": "मानव शरीर में रक्त को शुद्ध करने वाला अंग कौन-सा है?",
+      "en": "Which organ filters waste from the blood in the human body?",
+      "options": [
+        "Stomach",
+        "Pancreas",
+        "Kidney",
+        "Spleen"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ra178",
+      "tag": "Science",
+      "hi": "बिजली के बल्ब के फिलामेंट में सामान्यतः किस धातु का प्रयोग होता है?",
+      "en": "Which metal is commonly used for filaments in incandescent bulbs?",
+      "options": [
+        "Copper",
+        "Tungsten",
+        "Aluminium",
+        "Iron"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ra179",
+      "tag": "Science",
+      "hi": "पृथ्वी पर सबसे अधिक पाई जाने वाली गैस वायुमंडल में कौन-सी है?",
+      "en": "Which gas makes up about 78% of Earth's atmosphere?",
+      "options": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
+        "Argon"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ra180",
+      "tag": "Science",
+      "hi": "एक त्रिभुज के तीनों कोणों का योग कितना होता है?",
+      "en": "What is the sum of the three angles of a triangle?",
+      "options": [
+        "180°",
+        "270°",
+        "360°",
+        "90°"
+      ],
+      "answer": 0
     }
   ]
 }
