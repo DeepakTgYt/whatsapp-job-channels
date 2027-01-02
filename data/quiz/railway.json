@@ -2341,6 +2341,32 @@
         "90°"
       ],
       "answer": 0
+    },
+    {
+      "id": "ra181",
+      "tag": "GK",
+      "hi": "मानव शरीर में रक्त को शुद्ध (ऑक्सीजनयुक्त) करने वाला अंग कौन-सा है?",
+      "en": "Which organ oxygenates the blood in the human body?",
+      "options": [
+        "Lungs",
+        "Liver",
+        "Kidney",
+        "Stomach"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ra182",
+      "tag": "GK",
+      "hi": "एक त्रिभुज का आधार 10 सेमी और ऊँचाई 6 सेमी है। क्षेत्रफल कितना है?",
+      "en": "A triangle has base 10 cm and height 6 cm. What is its area (cm²)?",
+      "options": [
+        "60",
+        "16",
+        "30",
+        "32"
+      ],
+      "answer": 2
     }
   ]
 }

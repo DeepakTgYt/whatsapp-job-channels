@@ -2328,6 +2328,45 @@
         "Kolkata / कोलकाता"
       ],
       "answer": 1
+    },
+    {
+      "id": "bi180",
+      "tag": "Bihar",
+      "hi": "गंगा नदी बिहार के किस शहर से होकर बहती है?",
+      "en": "Through which of these Bihar cities does the Ganga flow?",
+      "options": [
+        "Patna",
+        "Gaya",
+        "Nawada",
+        "Jehanabad"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi181",
+      "tag": "Bihar",
+      "hi": "विक्रमशिला विश्वविद्यालय बिहार के किस जिले में स्थित था?",
+      "en": "In which district of Bihar was the ancient Vikramshila University located?",
+      "options": [
+        "Bhagalpur",
+        "Patna",
+        "Saran",
+        "Buxar"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "bi182",
+      "tag": "Bihar",
+      "hi": "8 और 7 का गुणनफल क्या है?",
+      "en": "What is the product of 8 and 7?",
+      "options": [
+        "54",
+        "56",
+        "48",
+        "63"
+      ],
+      "answer": 1
     }
   ]
 }

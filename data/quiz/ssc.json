@@ -2341,6 +2341,45 @@
         "Mango"
       ],
       "answer": 3
+    },
+    {
+      "id": "ss181",
+      "tag": "GK",
+      "hi": "भारत का सबसे बड़ा राज्य जनसंख्या में कौन-सा है (जनगणना 2011)?",
+      "en": "Which Indian state had the highest population in Census 2011?",
+      "options": [
+        "Maharashtra",
+        "Bihar",
+        "Uttar Pradesh",
+        "West Bengal"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ss182",
+      "tag": "GK",
+      "hi": "भारत की संविधान सभा के अस्थायी अध्यक्ष कौन थे?",
+      "en": "Who was the temporary (interim) President of India's Constituent Assembly?",
+      "options": [
+        "Rajendra Prasad",
+        "Sachchidananda Sinha",
+        "B. R. Ambedkar",
+        "Jawaharlal Nehru"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ss183",
+      "tag": "GK",
+      "hi": "12 का 25% कितना होता है?",
+      "en": "What is 25% of 12?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 2
     }
   ]
 }
